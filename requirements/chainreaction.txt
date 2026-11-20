@@ -1,0 +1,20 @@
+# Data-generation package (chainreaction/). Versions of the environments used to build ChainReaction-52K.
+#
+# Simulation (python -m chainreaction.simulate, the side-view driver): Python 3.13, CPU only, one thread per process.
+genesis-world==1.2.2
+quadrants==1.0.2           # kernel compiler of Genesis 1.2.2
+torch==2.11.0              # CPU build (pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu)
+numpy==2.2.3
+scipy==1.17.1
+trimesh==4.12.2
+#
+# Rendering: Blender 4.2.1 LTS (not a pip package). The scripts in chainreaction/*/blender/ run inside Blender's bundled
+# Python 3.11 and use only bpy / bmesh / mathutils / bpy_extras and the standard library; calibrate_hdri.py also uses
+# Blender's bundled OpenImageIO.
+#
+# Encoding, assembly, prompts, checks (Python >= 3.10). ffmpeg / ffprobe are used when installed (4.4 or newer),
+# otherwise the ffmpeg binary of imageio-ffmpeg.
+Pillow==12.3.0
+av==18.0.0
+imageio-ffmpeg==0.6.0
+opencv-python-headless==5.0.0.93   # optional: fast mp4 frame counts in the multiview assembly

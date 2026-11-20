@@ -1,0 +1,20 @@
+# Method package (augur/). Tested with Python 3.10 and CUDA 12.4.
+torch==2.6.0
+triton==3.2.0            # ships with the torch 2.6.0 Linux wheels; used by augur.model.identity_kl
+torchaudio==2.6.0        # install with --no-deps; only needed so that transformers 5.x imports
+diffusers==0.41.0        # Cosmos3 support (relu2 MLP, Nemotron norms, mRoPE helpers) needs >= 0.40
+transformers==5.19.0
+huggingface_hub==1.33.0
+accelerate==1.12.0       # diffusers from_pretrained of both transformers requires it
+safetensors==0.8.0
+tokenizers==0.23.3
+sentencepiece==0.2.2
+protobuf==7.36.2
+ftfy==6.3.1
+regex==2026.9.29
+numpy==1.26.4
+Pillow==13.0.0
+imageio==2.38.1
+imageio-ffmpeg==0.7.0    # ffmpeg binary if no system ffmpeg is installed
+av==18.1.0
+einops==0.8.2

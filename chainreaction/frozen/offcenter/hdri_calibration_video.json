@@ -1,0 +1,3055 @@
+{
+ "schema": "chainreaction.offcenter.hdri-calibration.v1",
+ "target_mean_rgb_255": 82.2,
+ "source_target": "original dataset first-frame median 82.2; original p10/p90=60.4/105.0",
+ "exposure": -2.0,
+ "view_transform": "AgX",
+ "cycles_samples": 128,
+ "standard_geometry": "fixed original L101 t0; neutral object albedo; median table/floor/wall PBR textures",
+ "read_rollouts": false,
+ "read_outcomes": false,
+ "room_lighting": "HDRI only",
+ "wall_lighting": "original lamps + HDRI",
+ "hdris": {
+  "ph_anniversary_lounge": {
+   "room": {
+    "strength": 2.414039496158386,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.92661458333333,
+     75.22358217592593,
+     63.58613425925926,
+     92.34136574074074
+    ],
+    "mean": 81.76942418981481,
+    "source_file": "hdri/anniversary_lounge_2k.hdr",
+    "source_md5": "2abe7be03ac56282a223f69a6ebfc142"
+   },
+   "wall": {
+    "strength": 0.2489035234649399,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.75120370370371,
+     95.50332175925926,
+     95.36649884259259,
+     93.00160300925926
+    ],
+    "mean": 94.65565682870371,
+    "source_file": "hdri/anniversary_lounge_2k.hdr",
+    "source_md5": "2abe7be03ac56282a223f69a6ebfc142"
+   }
+  },
+  "ph_kiara_interior": {
+   "room": {
+    "strength": 3.4200316003376874,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     76.41621527777778,
+     85.97274305555555,
+     72.1399074074074,
+     88.27652777777777
+    ],
+    "mean": 80.70134837962962,
+    "source_file": "hdri/kiara_interior_2k.hdr",
+    "source_md5": "690242ed5333041c7521e8b81fecb140"
+   },
+   "wall": {
+    "strength": 0.27281479999887315,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.60615162037037,
+     97.83538773148148,
+     92.91072337962963,
+     92.2132349537037
+    ],
+    "mean": 94.39137442129629,
+    "source_file": "hdri/kiara_interior_2k.hdr",
+    "source_md5": "690242ed5333041c7521e8b81fecb140"
+   }
+  },
+  "ph_blender_institute": {
+   "room": {
+    "strength": 2.4773434914307875,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     72.31587962962963,
+     82.02657407407408,
+     76.27074074074073,
+     94.30971064814815
+    ],
+    "mean": 81.23072627314815,
+    "source_file": "hdri/blender_institute_2k.hdr",
+    "source_md5": "83a521ae7a04943b98c5ecd973a63e4b"
+   },
+   "wall": {
+    "strength": 0.2519287963536844,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.03841435185186,
+     95.73710069444445,
+     93.36771412037037,
+     93.39548611111111
+    ],
+    "mean": 94.63467881944445,
+    "source_file": "hdri/blender_institute_2k.hdr",
+    "source_md5": "83a521ae7a04943b98c5ecd973a63e4b"
+   }
+  },
+  "ph_small_workshop": {
+   "room": {
+    "strength": 2.0144566631299963,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     62.2228125,
+     83.61637152777777,
+     72.2364236111111,
+     108.39755208333334
+    ],
+    "mean": 81.61828993055555,
+    "source_file": "hdri/small_workshop_2k.hdr",
+    "source_md5": "49729aaea6f3328d8264fb7010f3852c"
+   },
+   "wall": {
+    "strength": 0.2129240415302513,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.2193576388889,
+     96.8713425925926,
+     93.97731481481482,
+     96.62787037037037
+    ],
+    "mean": 95.67397135416667,
+    "source_file": "hdri/small_workshop_2k.hdr",
+    "source_md5": "49729aaea6f3328d8264fb7010f3852c"
+   }
+  },
+  "ph_comfy_cafe": {
+   "room": {
+    "strength": 2.272888242970946,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     77.65110532407408,
+     73.25030092592593,
+     82.49546296296296,
+     88.81467013888889
+    ],
+    "mean": 80.55288483796296,
+    "source_file": "hdri/comfy_cafe_2k.hdr",
+    "source_md5": "e8d670a951dcbb06c0bb1d3a7b351f15"
+   },
+   "wall": {
+    "strength": 0.30103627065986766,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     93.71418402777778,
+     94.58213541666667,
+     93.57722222222222,
+     93.21407986111112
+    ],
+    "mean": 93.77190538194446,
+    "source_file": "hdri/comfy_cafe_2k.hdr",
+    "source_md5": "e8d670a951dcbb06c0bb1d3a7b351f15"
+   }
+  },
+  "ph_art_studio": {
+   "room": {
+    "strength": 1.9344913922351226,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     72.66219328703704,
+     85.16987268518518,
+     81.82706018518519,
+     84.28679398148148
+    ],
+    "mean": 80.98648003472222,
+    "source_file": "hdri/art_studio_2k.hdr",
+    "source_md5": "7c9f6977565228f92e17c6b990c3d915"
+   },
+   "wall": {
+    "strength": 0.25794900823997985,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.2808738425926,
+     96.49466435185185,
+     94.25785300925926,
+     93.62361111111112
+    ],
+    "mean": 94.6642505787037,
+    "source_file": "hdri/art_studio_2k.hdr",
+    "source_md5": "7c9f6977565228f92e17c6b990c3d915"
+   }
+  },
+  "ph_blinds": {
+   "room": {
+    "strength": 3.1730242290695165,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     76.50077546296296,
+     115.44778935185185,
+     75.39977430555555,
+     61.038153935185186
+    ],
+    "mean": 82.09662326388889,
+    "source_file": "hdri/blinds_2k.hdr",
+    "source_md5": "f172dfbeeaa603a83339136310989b8f"
+   },
+   "wall": {
+    "strength": 0.2281708837257604,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     90.96909143518519,
+     96.93616898148149,
+     97.00017939814815,
+     96.33621527777778
+    ],
+    "mean": 95.31041377314816,
+    "source_file": "hdri/blinds_2k.hdr",
+    "source_md5": "f172dfbeeaa603a83339136310989b8f"
+   }
+  },
+  "ph_poly_haven_studio": {
+   "room": {
+    "strength": 2.399188628595448,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     88.09197916666666,
+     75.62377893518519,
+     73.95553819444444,
+     86.25662615740741
+    ],
+    "mean": 80.98198061342593,
+    "source_file": "hdri/poly_haven_studio_2k.hdr",
+    "source_md5": "38ea0ff2dbf4b4c7a272106bc0e89f7a"
+   },
+   "wall": {
+    "strength": 0.22515323971462284,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.40743055555555,
+     93.95155092592593,
+     94.3285474537037,
+     96.20019097222222
+    ],
+    "mean": 95.22192997685185,
+    "source_file": "hdri/poly_haven_studio_2k.hdr",
+    "source_md5": "38ea0ff2dbf4b4c7a272106bc0e89f7a"
+   }
+  },
+  "ph_fireplace": {
+   "room": {
+    "strength": 12.072600869958785,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     113.07441550925925,
+     86.1353587962963,
+     64.6502199074074,
+     66.83758101851852
+    ],
+    "mean": 82.67439380787037,
+    "source_file": "hdri/fireplace_2k.hdr",
+    "source_md5": "ba8837fa368e40a397272cb869e1439c"
+   },
+   "wall": {
+    "strength": 0.3826925342757245,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     93.59121527777778,
+     92.96888888888888,
+     92.88054976851852,
+     91.02332175925926
+    ],
+    "mean": 92.61599392361111,
+    "source_file": "hdri/fireplace_2k.hdr",
+    "source_md5": "ba8837fa368e40a397272cb869e1439c"
+   }
+  },
+  "ph_lebombo": {
+   "room": {
+    "strength": 1.3052473147081523,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     74.80213541666667,
+     88.1628125,
+     108.03840856481482,
+     59.92741898148148
+    ],
+    "mean": 82.73269386574074,
+    "source_file": "hdri/lebombo_2k.hdr",
+    "source_md5": "64e113e1206870e7683c4c519d4fc61a"
+   },
+   "wall": {
+    "strength": 0.23470158508973432,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     97.14201388888888,
+     95.55331018518518,
+     95.16329282407408,
+     92.94134837962963
+    ],
+    "mean": 95.19999131944444,
+    "source_file": "hdri/lebombo_2k.hdr",
+    "source_md5": "64e113e1206870e7683c4c519d4fc61a"
+   }
+  },
+  "ph_reading_room": {
+   "room": {
+    "strength": 2.538541315120467,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     80.46380208333333,
+     65.38489583333333,
+     84.40443865740741,
+     96.64773148148149
+    ],
+    "mean": 81.72521701388888,
+    "source_file": "hdri/reading_room_2k.hdr",
+    "source_md5": "df19e8658b7d83caba3041de29c5be04"
+   },
+   "wall": {
+    "strength": 0.23684040699557024,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     97.328125,
+     99.53351273148148,
+     91.39660879629629,
+     91.79659143518519
+    ],
+    "mean": 95.01370949074074,
+    "source_file": "hdri/reading_room_2k.hdr",
+    "source_md5": "df19e8658b7d83caba3041de29c5be04"
+   }
+  },
+  "ph_lythwood_lounge": {
+   "room": {
+    "strength": 2.136038208854798,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     92.5374363425926,
+     70.19747685185185,
+     85.8395949074074,
+     77.52711805555556
+    ],
+    "mean": 81.52540653935185,
+    "source_file": "hdri/lythwood_lounge_2k.hdr",
+    "source_md5": "a35c9a2e4a6e699135c99ef690f9c045"
+   },
+   "wall": {
+    "strength": 0.2315427894981671,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.64059606481482,
+     95.97030671296297,
+     94.19266782407408,
+     93.25058449074074
+    ],
+    "mean": 95.01353877314814,
+    "source_file": "hdri/lythwood_lounge_2k.hdr",
+    "source_md5": "a35c9a2e4a6e699135c99ef690f9c045"
+   }
+  },
+  "ph_small_empty_house": {
+   "room": {
+    "strength": 1.3541581833434557,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     76.56359953703704,
+     74.89372685185185,
+     82.17410300925926,
+     94.0732175925926
+    ],
+    "mean": 81.92616174768519,
+    "source_file": "hdri/small_empty_house_2k.hdr",
+    "source_md5": "635d42794d44f12e3b04724e792dd905"
+   },
+   "wall": {
+    "strength": 0.20912879189288128,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.93109953703704,
+     97.7682638888889,
+     93.73425347222222,
+     95.72535300925927
+    ],
+    "mean": 95.78974247685186,
+    "source_file": "hdri/small_empty_house_2k.hdr",
+    "source_md5": "635d42794d44f12e3b04724e792dd905"
+   }
+  },
+  "ph_small_empty_room_2": {
+   "room": {
+    "strength": 1.4893126500237885,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     78.33125578703704,
+     83.43969907407407,
+     81.854375,
+     82.9677025462963
+    ],
+    "mean": 81.64825810185185,
+    "source_file": "hdri/small_empty_room_2_2k.hdr",
+    "source_md5": "850441fa1b5b89f35d5b1063348515c6"
+   },
+   "wall": {
+    "strength": 0.2622117512424753,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.3702025462963,
+     96.00769097222222,
+     92.39458333333333,
+     93.61398148148149
+    ],
+    "mean": 94.34661458333335,
+    "source_file": "hdri/small_empty_room_2_2k.hdr",
+    "source_md5": "850441fa1b5b89f35d5b1063348515c6"
+   }
+  },
+  "ph_small_empty_room_1": {
+   "room": {
+    "strength": 2.0129268875543502,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     86.62743055555555,
+     82.99194444444444,
+     80.49014467592593,
+     73.48667824074074
+    ],
+    "mean": 80.89904947916666,
+    "source_file": "hdri/small_empty_room_1_2k.hdr",
+    "source_md5": "639f34d79f19cdaeb3611c7b87074b94"
+   },
+   "wall": {
+    "strength": 0.232211896735254,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     97.78040509259259,
+     99.00971643518518,
+     91.88322916666667,
+     91.65281828703704
+    ],
+    "mean": 95.08154224537037,
+    "source_file": "hdri/small_empty_room_1_2k.hdr",
+    "source_md5": "639f34d79f19cdaeb3611c7b87074b94"
+   }
+  },
+  "ph_aft_lounge": {
+   "room": {
+    "strength": 2.1355481297261103,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     68.61438657407408,
+     95.22921875,
+     62.71131365740741,
+     100.78385416666667
+    ],
+    "mean": 81.83469328703704,
+    "source_file": "hdri/aft_lounge_2k.hdr",
+    "source_md5": "30a3840a39aa12cfd2a0415b74e15484"
+   },
+   "wall": {
+    "strength": 0.22083321066836592,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     98.94747685185185,
+     100.60454282407407,
+     90.41726273148149,
+     91.78319444444445
+    ],
+    "mean": 95.43811921296296,
+    "source_file": "hdri/aft_lounge_2k.hdr",
+    "source_md5": "30a3840a39aa12cfd2a0415b74e15484"
+   }
+  },
+  "ph_cayley_interior": {
+   "room": {
+    "strength": 3.0183186490843616,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     84.86520833333333,
+     81.87289930555555,
+     65.35993055555555,
+     94.51991898148148
+    ],
+    "mean": 81.65448929398147,
+    "source_file": "hdri/cayley_interior_2k.hdr",
+    "source_md5": "96c874e6e3adafd7e4d8b2c0d44ff116"
+   },
+   "wall": {
+    "strength": 0.2818393559169101,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     93.53840277777778,
+     98.20070023148148,
+     93.51986111111111,
+     91.31691550925926
+    ],
+    "mean": 94.14396990740741,
+    "source_file": "hdri/cayley_interior_2k.hdr",
+    "source_md5": "96c874e6e3adafd7e4d8b2c0d44ff116"
+   }
+  },
+  "ph_glasshouse_interior": {
+   "room": {
+    "strength": 1.3124328711435493,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     89.10527777777777,
+     65.50771412037037,
+     86.39805555555556,
+     92.84391203703704
+    ],
+    "mean": 83.4637398726852,
+    "source_file": "hdri/glasshouse_interior_2k.hdr",
+    "source_md5": "5d57c59df1ebe0cc930c6b45dc9e0f34"
+   },
+   "wall": {
+    "strength": 0.21841605241685277,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.98929398148148,
+     96.69566550925926,
+     96.07765046296296,
+     93.8990798611111
+    ],
+    "mean": 95.4154224537037,
+    "source_file": "hdri/glasshouse_interior_2k.hdr",
+    "source_md5": "5d57c59df1ebe0cc930c6b45dc9e0f34"
+   }
+  },
+  "ph_small_empty_room_4": {
+   "room": {
+    "strength": 1.8730760104442725,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     73.25151041666666,
+     88.51373842592592,
+     90.21081018518518,
+     72.576875
+    ],
+    "mean": 81.13823350694445,
+    "source_file": "hdri/small_empty_room_4_2k.hdr",
+    "source_md5": "f7cb72fcdad06d4c533a5d16fc046383"
+   },
+   "wall": {
+    "strength": 0.22776587561751063,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     97.73177662037037,
+     99.02256944444444,
+     92.15399305555556,
+     91.73475694444444
+    ],
+    "mean": 95.16077401620369,
+    "source_file": "hdri/small_empty_room_4_2k.hdr",
+    "source_md5": "f7cb72fcdad06d4c533a5d16fc046383"
+   }
+  },
+  "ph_combination_room": {
+   "room": {
+    "strength": 1.9629862683877837,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     66.21043402777778,
+     70.86549768518519,
+     98.51576967592592,
+     91.42794560185185
+    ],
+    "mean": 81.75491174768518,
+    "source_file": "hdri/combination_room_2k.hdr",
+    "source_md5": "1f43bc52010775159f5c4270c68596b9"
+   },
+   "wall": {
+    "strength": 0.2688045738111814,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.88392939814815,
+     95.46779513888889,
+     93.08148148148148,
+     92.9403587962963
+    ],
+    "mean": 94.3433912037037,
+    "source_file": "hdri/combination_room_2k.hdr",
+    "source_md5": "1f43bc52010775159f5c4270c68596b9"
+   }
+  },
+  "ph_small_empty_room_3": {
+   "room": {
+    "strength": 1.225039818851169,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     81.62793981481481,
+     77.12200231481482,
+     99.70934606481481,
+     76.46918402777777
+    ],
+    "mean": 83.73211805555555,
+    "source_file": "hdri/small_empty_room_3_2k.hdr",
+    "source_md5": "0404409b925a4c7b9921c3ef261380df"
+   },
+   "wall": {
+    "strength": 0.2280854327050579,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.98057291666667,
+     96.93858796296297,
+     94.84219907407407,
+     92.46390625
+    ],
+    "mean": 95.05631655092593,
+    "source_file": "hdri/small_empty_room_3_2k.hdr",
+    "source_md5": "0404409b925a4c7b9921c3ef261380df"
+   }
+  },
+  "ph_machine_shop_02": {
+   "room": {
+    "strength": 1.957185800822477,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     82.08770833333334,
+     72.54612847222222,
+     81.48730902777778,
+     89.4007175925926
+    ],
+    "mean": 81.38046585648149,
+    "source_file": "hdri/machine_shop_02_2k.hdr",
+    "source_md5": "3f41f9b715922a46dd3f31175d08756e"
+   },
+   "wall": {
+    "strength": 0.23169383802218962,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.09615162037036,
+     97.59559027777777,
+     94.474375,
+     91.49391782407407
+    ],
+    "mean": 94.91500868055554,
+    "source_file": "hdri/machine_shop_02_2k.hdr",
+    "source_md5": "3f41f9b715922a46dd3f31175d08756e"
+   }
+  },
+  "ph_machine_shop_01": {
+   "room": {
+    "strength": 1.9880560470392725,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     72.23771412037037,
+     85.7061574074074,
+     77.9350925925926,
+     90.43430555555555
+    ],
+    "mean": 81.57831741898148,
+    "source_file": "hdri/machine_shop_01_2k.hdr",
+    "source_md5": "ff2f289179b8cdd5f275e4c034634caf"
+   },
+   "wall": {
+    "strength": 0.2154547203794788,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.15511574074074,
+     97.77587962962963,
+     93.05939814814815,
+     93.74601851851853
+    ],
+    "mean": 95.18410300925927,
+    "source_file": "hdri/machine_shop_01_2k.hdr",
+    "source_md5": "ff2f289179b8cdd5f275e4c034634caf"
+   }
+  },
+  "ph_wooden_lounge": {
+   "room": {
+    "strength": 4.151718778032209,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     81.08442708333334,
+     73.20609375,
+     83.16789930555555,
+     85.03932291666666
+    ],
+    "mean": 80.6244357638889,
+    "source_file": "hdri/wooden_lounge_2k.hdr",
+    "source_md5": "78cf3ef839f3683fbc762f2e84bfe287"
+   },
+   "wall": {
+    "strength": 0.28810583272127716,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.55409143518519,
+     96.58491319444444,
+     91.58820601851852,
+     91.26442708333333
+    ],
+    "mean": 93.99790943287036,
+    "source_file": "hdri/wooden_lounge_2k.hdr",
+    "source_md5": "78cf3ef839f3683fbc762f2e84bfe287"
+   }
+  },
+  "ph_boiler_room": {
+   "room": {
+    "strength": 1.472001303396161,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     70.09375578703704,
+     100.02189236111111,
+     89.49561921296296,
+     67.53457175925926
+    ],
+    "mean": 81.7864597800926,
+    "source_file": "hdri/boiler_room_2k.hdr",
+    "source_md5": "324d15c18b121a23fda28e35ba280072"
+   },
+   "wall": {
+    "strength": 0.25608565634681874,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.92837962962963,
+     96.03161458333334,
+     94.54454861111111,
+     93.12226851851852
+    ],
+    "mean": 94.65670283564815,
+    "source_file": "hdri/boiler_room_2k.hdr",
+    "source_md5": "324d15c18b121a23fda28e35ba280072"
+   }
+  },
+  "ph_vulture_hide": {
+   "room": {
+    "strength": 3.111292042215048,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     78.46583912037038,
+     109.55022569444445,
+     55.51324074074074,
+     84.89885416666667
+    ],
+    "mean": 82.10703993055556,
+    "source_file": "hdri/vulture_hide_2k.hdr",
+    "source_md5": "8d7d195c0104f352b4e95ee4dc20e48a"
+   },
+   "wall": {
+    "strength": 0.27130672972178677,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.9130613425926,
+     99.33299189814815,
+     91.63400462962963,
+     91.37216435185185
+    ],
+    "mean": 94.31305555555555,
+    "source_file": "hdri/vulture_hide_2k.hdr",
+    "source_md5": "8d7d195c0104f352b4e95ee4dc20e48a"
+   }
+  },
+  "ph_empty_workshop": {
+   "room": {
+    "strength": 1.4530330701216878,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.2520486111111,
+     72.04824074074074,
+     54.15538773148148,
+     106.62444444444445
+    ],
+    "mean": 82.02003038194445,
+    "source_file": "hdri/empty_workshop_2k.hdr",
+    "source_md5": "d1ddaae55c321db4ea1041045a7479c6"
+   },
+   "wall": {
+    "strength": 0.2077036600239682,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     97.20273726851852,
+     100.73030671296296,
+     92.09505787037037,
+     92.78072916666666
+    ],
+    "mean": 95.70220775462963,
+    "source_file": "hdri/empty_workshop_2k.hdr",
+    "source_md5": "d1ddaae55c321db4ea1041045a7479c6"
+   }
+  },
+  "ph_cowboy_town_saloon": {
+   "room": {
+    "strength": 3.6341284711885393,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     75.76277777777777,
+     79.75623842592593,
+     88.1940162037037,
+     80.13120949074074
+    ],
+    "mean": 80.96106047453704,
+    "source_file": "hdri/cowboy_town_saloon_2k.hdr",
+    "source_md5": "91c33f58f6509e292978cbb03bfb9846"
+   },
+   "wall": {
+    "strength": 0.23674961634853767,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     97.63606481481482,
+     98.05398726851851,
+     91.69313657407407,
+     92.25339699074074
+    ],
+    "mean": 94.90914641203703,
+    "source_file": "hdri/cowboy_town_saloon_2k.hdr",
+    "source_md5": "91c33f58f6509e292978cbb03bfb9846"
+   }
+  },
+  "ph_carpentry_shop_02": {
+   "room": {
+    "strength": 2.4062589792623386,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     82.17002314814815,
+     87.85035879629629,
+     75.55815972222223,
+     82.77446759259259
+    ],
+    "mean": 82.08825231481481,
+    "source_file": "hdri/carpentry_shop_02_2k.hdr",
+    "source_md5": "0d651db9aa3bd8352cb0bfd166001a9d"
+   },
+   "wall": {
+    "strength": 0.2989770716576648,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     93.76889467592592,
+     98.85046296296296,
+     92.05796296296296,
+     90.70333912037037
+    ],
+    "mean": 93.84516493055557,
+    "source_file": "hdri/carpentry_shop_02_2k.hdr",
+    "source_md5": "0d651db9aa3bd8352cb0bfd166001a9d"
+   }
+  },
+  "ph_pump_house": {
+   "room": {
+    "strength": 3.9949577068345707,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     77.78966435185185,
+     80.78237268518518,
+     68.92885995370371,
+     102.13164930555556
+    ],
+    "mean": 82.40813657407406,
+    "source_file": "hdri/pump_house_2k.hdr",
+    "source_md5": "5bf0372ce0c15f63c10885a970da7650"
+   },
+   "wall": {
+    "strength": 0.3074160580407139,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.93956597222223,
+     98.82515625,
+     89.66006944444445,
+     89.60567708333333
+    ],
+    "mean": 93.7576171875,
+    "source_file": "hdri/pump_house_2k.hdr",
+    "source_md5": "5bf0372ce0c15f63c10885a970da7650"
+   }
+  },
+  "ph_garage": {
+   "room": {
+    "strength": 2.582080239649786,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     86.43654513888889,
+     82.74037615740741,
+     76.025625,
+     81.64282407407407
+    ],
+    "mean": 81.71134259259259,
+    "source_file": "hdri/garage_2k.hdr",
+    "source_md5": "e43a391386ea83de09d259d607b2ef2a"
+   },
+   "wall": {
+    "strength": 0.3256485944665206,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     92.85096643518519,
+     90.85702546296297,
+     93.38637152777778,
+     96.24629050925925
+    ],
+    "mean": 93.33516348379631,
+    "source_file": "hdri/garage_2k.hdr",
+    "source_md5": "e43a391386ea83de09d259d607b2ef2a"
+   }
+  },
+  "ph_boma": {
+   "room": {
+    "strength": 2.7408655443446195,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.70480902777778,
+     70.69020254629629,
+     69.51421875,
+     90.7722048611111
+    ],
+    "mean": 81.6703587962963,
+    "source_file": "hdri/boma_2k.hdr",
+    "source_md5": "385d91640b007c7cacbc334a03549232"
+   },
+   "wall": {
+    "strength": 0.21795231967181336,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.69624421296297,
+     99.9027199074074,
+     92.05641782407407,
+     92.91729745370371
+    ],
+    "mean": 95.39316984953705,
+    "source_file": "hdri/boma_2k.hdr",
+    "source_md5": "385d91640b007c7cacbc334a03549232"
+   }
+  },
+  "ph_hayloft": {
+   "room": {
+    "strength": 4.002933364760658,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     83.28674189814815,
+     85.06967592592592,
+     59.73025462962963,
+     101.58308449074075
+    ],
+    "mean": 82.41743923611111,
+    "source_file": "hdri/hayloft_2k.hdr",
+    "source_md5": "79a22bda93859e1f6470a362dd83e158"
+   },
+   "wall": {
+    "strength": 0.2205638190339114,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.61574652777777,
+     98.19927083333333,
+     92.80127893518518,
+     95.59105324074073
+    ],
+    "mean": 95.30183738425926,
+    "source_file": "hdri/hayloft_2k.hdr",
+    "source_md5": "79a22bda93859e1f6470a362dd83e158"
+   }
+  },
+  "ph_sundowner_deck": {
+   "room": {
+    "strength": 1.8884860646860362,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     50.38991898148148,
+     59.35570023148148,
+     116.01087962962963,
+     100.63755787037037
+    ],
+    "mean": 81.59851417824073,
+    "source_file": "hdri/sundowner_deck_2k.hdr",
+    "source_md5": "01d0b010faf3ff9ed14d2ff23ea4a9cc"
+   },
+   "wall": {
+    "strength": 0.20152916625855286,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.29749421296296,
+     97.6154224537037,
+     99.04444444444445,
+     91.48668981481481
+    ],
+    "mean": 96.11101273148148,
+    "source_file": "hdri/sundowner_deck_2k.hdr",
+    "source_md5": "01d0b010faf3ff9ed14d2ff23ea4a9cc"
+   }
+  },
+  "ph_bush_restaurant": {
+   "room": {
+    "strength": 2.8832887350485006,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     60.202581018518515,
+     108.9489525462963,
+     61.76076967592593,
+     96.17193287037037
+    ],
+    "mean": 81.77105902777778,
+    "source_file": "hdri/bush_restaurant_2k.hdr",
+    "source_md5": "bf5fb380db272ea2a5be13460991856b"
+   },
+   "wall": {
+    "strength": 0.2858524145242469,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     92.7605613425926,
+     98.82612268518518,
+     92.75058449074074,
+     92.2276099537037
+    ],
+    "mean": 94.14121961805554,
+    "source_file": "hdri/bush_restaurant_2k.hdr",
+    "source_md5": "bf5fb380db272ea2a5be13460991856b"
+   }
+  },
+  "ph_storeroom": {
+   "room": {
+    "strength": 3.1243381175085814,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     75.54907986111111,
+     83.79872685185185,
+     85.9221875,
+     82.82781828703703
+    ],
+    "mean": 82.024453125,
+    "source_file": "hdri/storeroom_2k.hdr",
+    "source_md5": "94887e4603a9400bad32ed977b28a201"
+   },
+   "wall": {
+    "strength": 0.32072255267094596,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     91.95940972222222,
+     96.29636574074074,
+     95.02065393518518,
+     90.58597800925926
+    ],
+    "mean": 93.46560185185186,
+    "source_file": "hdri/storeroom_2k.hdr",
+    "source_md5": "94887e4603a9400bad32ed977b28a201"
+   }
+  },
+  "ph_workshop": {
+   "room": {
+    "strength": 1.863015746115648,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     90.5948900462963,
+     80.48339699074074,
+     69.77313657407407,
+     85.7228587962963
+    ],
+    "mean": 81.64357060185185,
+    "source_file": "hdri/workshop_2k.hdr",
+    "source_md5": "e999da23df83e6592ab6513f9422e45c"
+   },
+   "wall": {
+    "strength": 0.21854173019102566,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.73713541666666,
+     94.77221064814815,
+     94.75912037037037,
+     96.08000578703704
+    ],
+    "mean": 95.08711805555555,
+    "source_file": "hdri/workshop_2k.hdr",
+    "source_md5": "e999da23df83e6592ab6513f9422e45c"
+   }
+  },
+  "ph_vintage_measuring_lab": {
+   "room": {
+    "strength": 2.4839230677092896,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     83.64291666666666,
+     81.68543402777777,
+     79.92394097222223,
+     80.42735532407407
+    ],
+    "mean": 81.41991174768519,
+    "source_file": "hdri/vintage_measuring_lab_2k.hdr",
+    "source_md5": "0e50df8fe70d0c744c2214f3856804a2"
+   },
+   "wall": {
+    "strength": 0.28367232968137546,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     93.27208912037037,
+     98.28489583333334,
+     93.75382523148149,
+     90.95148148148148
+    ],
+    "mean": 94.06557291666667,
+    "source_file": "hdri/vintage_measuring_lab_2k.hdr",
+    "source_md5": "0e50df8fe70d0c744c2214f3856804a2"
+   }
+  },
+  "ph_bank_vault": {
+   "room": {
+    "strength": 1.9903943805190352,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     80.42013888888889,
+     77.02240740740741,
+     83.84005208333333,
+     86.93129050925926
+    ],
+    "mean": 82.05347222222223,
+    "source_file": "hdri/bank_vault_2k.hdr",
+    "source_md5": "75ccab3ecd19f987174d6a64e12b3bf3"
+   },
+   "wall": {
+    "strength": 0.25885590944004744,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     98.79963541666666,
+     97.14938078703703,
+     90.58105902777778,
+     91.43785300925926
+    ],
+    "mean": 94.49198206018518,
+    "source_file": "hdri/bank_vault_2k.hdr",
+    "source_md5": "75ccab3ecd19f987174d6a64e12b3bf3"
+   }
+  },
+  "ph_warm_restaurant_night": {
+   "room": {
+    "strength": 2.5833200246187005,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     88.42989583333333,
+     79.06453125,
+     77.42956597222222,
+     77.9945949074074
+    ],
+    "mean": 80.72964699074075,
+    "source_file": "hdri/warm_restaurant_night_2k.hdr",
+    "source_md5": "204912b76d7756ccbfb87719fd540aa5"
+   },
+   "wall": {
+    "strength": 0.25921385886650194,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.21313657407407,
+     96.59024884259259,
+     95.5090798611111,
+     91.95393518518519
+    ],
+    "mean": 94.56660011574073,
+    "source_file": "hdri/warm_restaurant_night_2k.hdr",
+    "source_md5": "204912b76d7756ccbfb87719fd540aa5"
+   }
+  },
+  "ph_autoshop_01": {
+   "room": {
+    "strength": 1.5063436815244255,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     82.76460648148148,
+     81.26049768518519,
+     82.06311921296296,
+     78.48320023148148
+    ],
+    "mean": 81.14285590277777,
+    "source_file": "hdri/autoshop_01_2k.hdr",
+    "source_md5": "15482ac3b9a1aa723add98d5612c2c15"
+   },
+   "wall": {
+    "strength": 0.25915515266696165,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.57625578703704,
+     94.77377893518519,
+     94.82982060185185,
+     94.38620949074074
+    ],
+    "mean": 94.6415162037037,
+    "source_file": "hdri/autoshop_01_2k.hdr",
+    "source_md5": "15482ac3b9a1aa723add98d5612c2c15"
+   }
+  },
+  "ph_aerodynamics_workshop": {
+   "room": {
+    "strength": 3.1755571028071197,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     64.78678819444444,
+     66.98325810185185,
+     92.00067708333333,
+     101.04130787037037
+    ],
+    "mean": 81.2030078125,
+    "source_file": "hdri/aerodynamics_workshop_2k.hdr",
+    "source_md5": "e5790090543ff6526d71efc854451a57"
+   },
+   "wall": {
+    "strength": 0.2924098791684569,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.58662615740741,
+     95.75110532407408,
+     92.81637731481482,
+     93.59818287037037
+    ],
+    "mean": 94.18807291666667,
+    "source_file": "hdri/aerodynamics_workshop_2k.hdr",
+    "source_md5": "e5790090543ff6526d71efc854451a57"
+   }
+  },
+  "ph_machine_shop_03": {
+   "room": {
+    "strength": 2.75087254791275,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     80.96258101851852,
+     70.73038773148149,
+     91.10642361111111,
+     79.16236689814815
+    ],
+    "mean": 80.49043981481482,
+    "source_file": "hdri/machine_shop_03_2k.hdr",
+    "source_md5": "5a296b7b7fe2f0fbc2761f605299f0e4"
+   },
+   "wall": {
+    "strength": 0.30244819582814647,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     93.73193287037037,
+     95.13794560185185,
+     94.2240625,
+     91.85415509259259
+    ],
+    "mean": 93.7370240162037,
+    "source_file": "hdri/machine_shop_03_2k.hdr",
+    "source_md5": "5a296b7b7fe2f0fbc2761f605299f0e4"
+   }
+  },
+  "ph_newman_cafeteria": {
+   "room": {
+    "strength": 1.5629670838575491,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     84.87105902777778,
+     81.74744791666667,
+     78.13393518518518,
+     81.19240162037038
+    ],
+    "mean": 81.4862109375,
+    "source_file": "hdri/newman_cafeteria_2k.hdr",
+    "source_md5": "59bb3ed9a6d2e70aaaa7cf184fa92b31"
+   },
+   "wall": {
+    "strength": 0.25951234190173583,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.4286400462963,
+     97.73876157407408,
+     92.90491898148149,
+     91.8186863425926
+    ],
+    "mean": 94.47275173611112,
+    "source_file": "hdri/newman_cafeteria_2k.hdr",
+    "source_md5": "59bb3ed9a6d2e70aaaa7cf184fa92b31"
+   }
+  },
+  "ph_warm_restaurant": {
+   "room": {
+    "strength": 2.7714156040552513,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     75.30724537037037,
+     66.8121875,
+     83.67652777777778,
+     102.80836226851852
+    ],
+    "mean": 82.15108072916667,
+    "source_file": "hdri/warm_restaurant_2k.hdr",
+    "source_md5": "3f971acf11ccf70a65807544d91ae71e"
+   },
+   "wall": {
+    "strength": 0.21463811464984403,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.30498263888889,
+     100.93100694444445,
+     92.85527199074075,
+     92.11475694444445
+    ],
+    "mean": 95.55150462962962,
+    "source_file": "hdri/warm_restaurant_2k.hdr",
+    "source_md5": "3f971acf11ccf70a65807544d91ae71e"
+   }
+  },
+  "ph_aircraft_workshop_01": {
+   "room": {
+    "strength": 2.838426452452127,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     83.14098958333334,
+     83.3083275462963,
+     84.41180555555556,
+     79.77274305555555
+    ],
+    "mean": 82.65846643518519,
+    "source_file": "hdri/aircraft_workshop_01_2k.hdr",
+    "source_md5": "718023aa8411cf205d83b2b91c8c5993"
+   },
+   "wall": {
+    "strength": 0.2743359510866506,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.31546296296297,
+     96.08100694444444,
+     92.64334490740741,
+     92.08604166666667
+    ],
+    "mean": 94.28146412037037,
+    "source_file": "hdri/aircraft_workshop_01_2k.hdr",
+    "source_md5": "718023aa8411cf205d83b2b91c8c5993"
+   }
+  },
+  "ph_industrial_workshop_foundry": {
+   "room": {
+    "strength": 1.8664091280155166,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     76.25202546296296,
+     75.89132523148149,
+     83.05623263888889,
+     89.40126736111111
+    ],
+    "mean": 81.15021267361112,
+    "source_file": "hdri/industrial_workshop_foundry_2k.hdr",
+    "source_md5": "b32ccf18584d284cead88d36ec617c8c"
+   },
+   "wall": {
+    "strength": 0.2319090007077348,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.09285300925926,
+     97.06641203703704,
+     93.17607638888889,
+     93.33243634259259
+    ],
+    "mean": 94.91694444444444,
+    "source_file": "hdri/industrial_workshop_foundry_2k.hdr",
+    "source_md5": "b32ccf18584d284cead88d36ec617c8c"
+   }
+  },
+  "ph_carpentry_shop_01": {
+   "room": {
+    "strength": 1.485045309336656,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     90.5022974537037,
+     73.20616319444444,
+     76.77808449074074,
+     85.90520833333333
+    ],
+    "mean": 81.59793836805557,
+    "source_file": "hdri/carpentry_shop_01_2k.hdr",
+    "source_md5": "372d771afcc364430a6dc7fd2d287b17"
+   },
+   "wall": {
+    "strength": 0.20451198847875782,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.04319444444444,
+     98.32796296296296,
+     97.39817708333334,
+     92.69422453703703
+    ],
+    "mean": 95.61588975694444,
+    "source_file": "hdri/carpentry_shop_01_2k.hdr",
+    "source_md5": "372d771afcc364430a6dc7fd2d287b17"
+   }
+  },
+  "ph_artist_workshop": {
+   "room": {
+    "strength": 4.082969220428098,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     77.74037615740741,
+     80.88619791666666,
+     79.60052662037037,
+     84.46017939814814
+    ],
+    "mean": 80.67182002314814,
+    "source_file": "hdri/artist_workshop_2k.hdr",
+    "source_md5": "a8ae489db50601b645bda82c0eb2510a"
+   },
+   "wall": {
+    "strength": 0.3502300359893509,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.11861111111111,
+     95.95394097222223,
+     91.17085648148148,
+     90.50951967592593
+    ],
+    "mean": 92.93823206018519,
+    "source_file": "hdri/artist_workshop_2k.hdr",
+    "source_md5": "a8ae489db50601b645bda82c0eb2510a"
+   }
+  },
+  "ph_auto_service": {
+   "room": {
+    "strength": 3.724020801392968,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     80.9295775462963,
+     82.60008680555555,
+     83.59157986111111,
+     83.56028935185185
+    ],
+    "mean": 82.6703833912037,
+    "source_file": "hdri/auto_service_2k.hdr",
+    "source_md5": "81d7fb202d6e183ac5343e59846ebf46"
+   },
+   "wall": {
+    "strength": 0.2870123779076505,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     93.85754629629629,
+     94.09561342592593,
+     93.75137731481482,
+     94.47013888888888
+    ],
+    "mean": 94.04366898148147,
+    "source_file": "hdri/auto_service_2k.hdr",
+    "source_md5": "81d7fb202d6e183ac5343e59846ebf46"
+   }
+  },
+  "ph_university_workshop": {
+   "room": {
+    "strength": 1.2141716522169543,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     80.68964699074074,
+     77.40699652777778,
+     79.47041087962963,
+     93.57188657407407
+    ],
+    "mean": 82.78473524305556,
+    "source_file": "hdri/university_workshop_2k.hdr",
+    "source_md5": "4f89885623f62a6ca461634c36859c4c"
+   },
+   "wall": {
+    "strength": 0.20419866098650366,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.64842592592592,
+     98.84412037037038,
+     94.69414351851852,
+     95.9505787037037
+    ],
+    "mean": 96.03431712962963,
+    "source_file": "hdri/university_workshop_2k.hdr",
+    "source_md5": "4f89885623f62a6ca461634c36859c4c"
+   }
+  },
+  "ph_warm_bar": {
+   "room": {
+    "strength": 3.318664249449883,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     86.69776620370371,
+     70.59309027777778,
+     99.1655787037037,
+     69.66225694444445
+    ],
+    "mean": 81.5296730324074,
+    "source_file": "hdri/warm_bar_2k.hdr",
+    "source_md5": "0d4e532d924ecbb167d5704c2f5a85b1"
+   },
+   "wall": {
+    "strength": 0.26388507582763066,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     98.00867476851852,
+     95.66612847222223,
+     91.41298611111111,
+     92.96045717592592
+    ],
+    "mean": 94.51206163194443,
+    "source_file": "hdri/warm_bar_2k.hdr",
+    "source_md5": "0d4e532d924ecbb167d5704c2f5a85b1"
+   }
+  },
+  "ph_yaris_interior_garage": {
+   "room": {
+    "strength": 4.958254804947435,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     80.02023726851851,
+     88.52969907407407,
+     74.82825810185186,
+     85.72681712962962
+    ],
+    "mean": 82.27625289351852,
+    "source_file": "hdri/yaris_interior_garage_2k.hdr",
+    "source_md5": "d06744a1c8eb1f1746dadc558a390547"
+   },
+   "wall": {
+    "strength": 0.2715525198543597,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     97.13149884259259,
+     99.65158564814814,
+     90.55670717592592,
+     90.21328703703703
+    ],
+    "mean": 94.38826967592593,
+    "source_file": "hdri/yaris_interior_garage_2k.hdr",
+    "source_md5": "d06744a1c8eb1f1746dadc558a390547"
+   }
+  },
+  "ph_lythwood_room": {
+   "room": {
+    "strength": 1.317770225407042,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     78.2553125,
+     87.18153935185185,
+     58.85794560185185,
+     107.50193287037037
+    ],
+    "mean": 82.94918258101852,
+    "source_file": "hdri/lythwood_room_2k.hdr",
+    "source_md5": "2c314878df439e93bc7ea4ddb8358517"
+   },
+   "wall": {
+    "strength": 0.19862063709723232,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.36236689814815,
+     97.49322337962963,
+     94.60119212962962,
+     95.34664351851852
+    ],
+    "mean": 95.95085648148148,
+    "source_file": "hdri/lythwood_room_2k.hdr",
+    "source_md5": "2c314878df439e93bc7ea4ddb8358517"
+   }
+  },
+  "ph_brown_photostudio_06": {
+   "room": {
+    "strength": 2.2775366174379905,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     74.66829282407407,
+     75.05259259259259,
+     69.60888310185184,
+     106.54269097222222
+    ],
+    "mean": 81.46811487268518,
+    "source_file": "hdri/brown_photostudio_06_2k.hdr",
+    "source_md5": "85111ae9f004ddb760b4d87511912346"
+   },
+   "wall": {
+    "strength": 0.23471860780872555,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.49007523148148,
+     98.16139467592592,
+     93.90365740740741,
+     92.81905092592592
+    ],
+    "mean": 95.09354456018518,
+    "source_file": "hdri/brown_photostudio_06_2k.hdr",
+    "source_md5": "85111ae9f004ddb760b4d87511912346"
+   }
+  },
+  "ph_white_studio_06": {
+   "room": {
+    "strength": 1.4766453079677224,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     76.73476273148148,
+     87.69053819444444,
+     87.59363425925926,
+     73.92983796296296
+    ],
+    "mean": 81.48719328703703,
+    "source_file": "hdri/white_studio_06_2k.hdr",
+    "source_md5": "ffd43b45cebee561f17379a00188fe04"
+   },
+   "wall": {
+    "strength": 0.25030666329725904,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.41017939814814,
+     94.87814236111112,
+     94.64508101851852,
+     95.09442708333333
+    ],
+    "mean": 95.00695746527776,
+    "source_file": "hdri/white_studio_06_2k.hdr",
+    "source_md5": "ffd43b45cebee561f17379a00188fe04"
+   }
+  },
+  "ph_christmas_photo_studio_01": {
+   "room": {
+    "strength": 2.9250542251178917,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     83.44670717592592,
+     70.58808449074074,
+     101.05686921296297,
+     70.68479166666667
+    ],
+    "mean": 81.44411313657407,
+    "source_file": "hdri/christmas_photo_studio_01_2k.hdr",
+    "source_md5": "775750d7ea7f12d9cd5be6acf3583899"
+   },
+   "wall": {
+    "strength": 0.32645817782975556,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.41098958333333,
+     96.15177662037037,
+     90.66977430555555,
+     90.32098379629629
+    ],
+    "mean": 93.38838107638888,
+    "source_file": "hdri/christmas_photo_studio_01_2k.hdr",
+    "source_md5": "775750d7ea7f12d9cd5be6acf3583899"
+   }
+  },
+  "ph_relax_inn_seaview_suite": {
+   "room": {
+    "strength": 1.8992150790492084,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     88.97004050925926,
+     84.97972800925926,
+     75.41079282407408,
+     76.82383101851852
+    ],
+    "mean": 81.54609809027778,
+    "source_file": "hdri/relax_inn_seaview_suite_2k.hdr",
+    "source_md5": "fb1f4df75a26e75a7d37873f8007bda7"
+   },
+   "wall": {
+    "strength": 0.21378672880541308,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.89701967592593,
+     98.21872685185186,
+     94.37609953703704,
+     92.63947337962964
+    ],
+    "mean": 95.53282986111111,
+    "source_file": "hdri/relax_inn_seaview_suite_2k.hdr",
+    "source_md5": "fb1f4df75a26e75a7d37873f8007bda7"
+   }
+  },
+  "ph_blue_photo_studio": {
+   "room": {
+    "strength": 2.1145193777794624,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     93.19348379629629,
+     62.43975694444445,
+     102.6891087962963,
+     67.94064814814814
+    ],
+    "mean": 81.56574942129629,
+    "source_file": "hdri/blue_photo_studio_2k.hdr",
+    "source_md5": "77ae1a9cb860ec91e202ae06c3972461"
+   },
+   "wall": {
+    "strength": 0.2219870209781642,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     97.38583333333334,
+     95.793125,
+     93.33777777777777,
+     93.96541666666667
+    ],
+    "mean": 95.12053819444445,
+    "source_file": "hdri/blue_photo_studio_2k.hdr",
+    "source_md5": "77ae1a9cb860ec91e202ae06c3972461"
+   }
+  },
+  "ph_christmas_photo_studio_02": {
+   "room": {
+    "strength": 3.83458221390819,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     73.88201967592593,
+     80.27190972222222,
+     84.23122106481482,
+     84.49390625
+    ],
+    "mean": 80.71976417824074,
+    "source_file": "hdri/christmas_photo_studio_02_2k.hdr",
+    "source_md5": "1f02e40ffe1c8053745de5d8589d1266"
+   },
+   "wall": {
+    "strength": 0.30008053457802064,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.75751736111111,
+     97.25429398148148,
+     91.19520833333333,
+     91.0596875
+    ],
+    "mean": 93.81667679398147,
+    "source_file": "hdri/christmas_photo_studio_02_2k.hdr",
+    "source_md5": "1f02e40ffe1c8053745de5d8589d1266"
+   }
+  },
+  "ph_studio_country_hall": {
+   "room": {
+    "strength": 1.6019806603366007,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     83.42226273148148,
+     68.06964120370371,
+     86.7941087962963,
+     87.46977430555556
+    ],
+    "mean": 81.43894675925927,
+    "source_file": "hdri/studio_country_hall_2k.hdr",
+    "source_md5": "5722d1b7f1a119fdf16482452a8c25d8"
+   },
+   "wall": {
+    "strength": 0.2387830109381294,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.63261574074075,
+     96.06278356481481,
+     94.44864583333333,
+     92.87504629629629
+    ],
+    "mean": 95.00477285879629,
+    "source_file": "hdri/studio_country_hall_2k.hdr",
+    "source_md5": "5722d1b7f1a119fdf16482452a8c25d8"
+   }
+  },
+  "ph_hotel_room": {
+   "room": {
+    "strength": 0.9270273254638762,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     74.79341435185185,
+     81.70445601851851,
+     78.47225115740741,
+     92.54921296296297
+    ],
+    "mean": 81.8798336226852,
+    "source_file": "hdri/hotel_room_2k.hdr",
+    "source_md5": "c9c57b1e904f6003a30d08074a807125"
+   },
+   "wall": {
+    "strength": 0.18761784756259164,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.13855324074073,
+     97.99917245370371,
+     97.27972800925926,
+     93.64992476851852
+    ],
+    "mean": 95.76684461805556,
+    "source_file": "hdri/hotel_room_2k.hdr",
+    "source_md5": "c9c57b1e904f6003a30d08074a807125"
+   }
+  },
+  "ph_brown_photostudio_07": {
+   "room": {
+    "strength": 1.9779390094137346,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     74.1764988425926,
+     95.84350694444444,
+     74.60462384259259,
+     79.34989583333333
+    ],
+    "mean": 80.99363136574074,
+    "source_file": "hdri/brown_photostudio_07_2k.hdr",
+    "source_md5": "ce8a16424cf1304b6701b6f808d1a446"
+   },
+   "wall": {
+    "strength": 0.22016968157825856,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.57116898148148,
+     99.57407986111112,
+     92.53688078703703,
+     92.52292824074074
+    ],
+    "mean": 95.30126446759259,
+    "source_file": "hdri/brown_photostudio_07_2k.hdr",
+    "source_md5": "ce8a16424cf1304b6701b6f808d1a446"
+   }
+  },
+  "ph_christmas_photo_studio_04": {
+   "room": {
+    "strength": 2.5698462417570007,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     93.81744791666667,
+     64.93461226851852,
+     68.09380208333333,
+     96.42223958333334
+    ],
+    "mean": 80.81702546296297,
+    "source_file": "hdri/christmas_photo_studio_04_2k.hdr",
+    "source_md5": "2b9b2b2f1d15cdc102cf9884c575a7f5"
+   },
+   "wall": {
+    "strength": 0.28650949125527675,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.94641782407408,
+     93.9175462962963,
+     94.33625,
+     93.36898726851852
+    ],
+    "mean": 94.14230034722223,
+    "source_file": "hdri/christmas_photo_studio_04_2k.hdr",
+    "source_md5": "2b9b2b2f1d15cdc102cf9884c575a7f5"
+   }
+  },
+  "ph_colorful_studio": {
+   "room": {
+    "strength": 1.433964986820488,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     74.46718171296297,
+     75.66626157407407,
+     87.34185763888888,
+     90.67546875
+    ],
+    "mean": 82.03769241898148,
+    "source_file": "hdri/colorful_studio_2k.hdr",
+    "source_md5": "ae93f6f5171ccd7067c5b993121edaaa"
+   },
+   "wall": {
+    "strength": 0.23276428517814282,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.81927662037037,
+     98.73344907407407,
+     94.921875,
+     91.05936342592592
+    ],
+    "mean": 94.8834910300926,
+    "source_file": "hdri/colorful_studio_2k.hdr",
+    "source_md5": "ae93f6f5171ccd7067c5b993121edaaa"
+   }
+  },
+  "ph_christmas_photo_studio_06": {
+   "room": {
+    "strength": 2.0189413501962252,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     79.26265046296297,
+     78.51938657407408,
+     70.1196875,
+     97.03123842592592
+    ],
+    "mean": 81.23324074074074,
+    "source_file": "hdri/christmas_photo_studio_06_2k.hdr",
+    "source_md5": "030c58596bb58f0ed2a6c4ea077a9c28"
+   },
+   "wall": {
+    "strength": 0.22278751987842266,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.54585069444444,
+     96.08357638888889,
+     94.85846064814815,
+     94.7466087962963
+    ],
+    "mean": 95.30862413194444,
+    "source_file": "hdri/christmas_photo_studio_06_2k.hdr",
+    "source_md5": "030c58596bb58f0ed2a6c4ea077a9c28"
+   }
+  },
+  "ph_brown_photostudio_01": {
+   "room": {
+    "strength": 1.5693302168128271,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     76.26692708333333,
+     80.15781828703703,
+     94.42192708333333,
+     75.66321759259259
+    ],
+    "mean": 81.62747251157407,
+    "source_file": "hdri/brown_photostudio_01_2k.hdr",
+    "source_md5": "68850369d34d65fdd044b471581bc707"
+   },
+   "wall": {
+    "strength": 0.2136660108172564,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.5877951388889,
+     98.63004050925926,
+     93.07671296296296,
+     93.7855787037037
+    ],
+    "mean": 95.52003182870371,
+    "source_file": "hdri/brown_photostudio_01_2k.hdr",
+    "source_md5": "68850369d34d65fdd044b471581bc707"
+   }
+  },
+  "ph_tv_studio": {
+   "room": {
+    "strength": 1.328001726441294,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     89.02899884259259,
+     61.184820601851854,
+     86.86131944444445,
+     98.29328125
+    ],
+    "mean": 83.84210503472222,
+    "source_file": "hdri/tv_studio_2k.hdr",
+    "source_md5": "48b035c7ac9d3b0ca361eed37da8b2be"
+   },
+   "wall": {
+    "strength": 0.21785815326088823,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.25741898148148,
+     95.6516261574074,
+     94.67965856481482,
+     95.03050347222222
+    ],
+    "mean": 95.40480179398148,
+    "source_file": "hdri/tv_studio_2k.hdr",
+    "source_md5": "48b035c7ac9d3b0ca361eed37da8b2be"
+   }
+  },
+  "ph_cabin": {
+   "room": {
+    "strength": 1.9971030555513405,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     78.33277199074074,
+     87.3581076388889,
+     93.62111689814814,
+     66.92780671296296
+    ],
+    "mean": 81.5599508101852,
+    "source_file": "hdri/cabin_2k.hdr",
+    "source_md5": "014ba9af3dc1813469110f9feb2a5b37"
+   },
+   "wall": {
+    "strength": 0.2734569062079145,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     93.99295138888888,
+     94.63321759259259,
+     95.67938657407407,
+     93.68620949074074
+    ],
+    "mean": 94.49794126157407,
+    "source_file": "hdri/cabin_2k.hdr",
+    "source_md5": "014ba9af3dc1813469110f9feb2a5b37"
+   }
+  },
+  "ph_photo_studio_broadway_hall": {
+   "room": {
+    "strength": 1.4870637733890713,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     79.20789930555556,
+     100.71886574074074,
+     78.99693287037037,
+     69.17340277777778
+    ],
+    "mean": 82.0242751736111,
+    "source_file": "hdri/photo_studio_broadway_hall_2k.hdr",
+    "source_md5": "0b7c928ae8a7a667138905780c0c3aae"
+   },
+   "wall": {
+    "strength": 0.21880737617812837,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.57984953703703,
+     96.62471643518519,
+     93.37578125,
+     95.1144386574074
+    ],
+    "mean": 95.4236964699074,
+    "source_file": "hdri/photo_studio_broadway_hall_2k.hdr",
+    "source_md5": "0b7c928ae8a7a667138905780c0c3aae"
+   }
+  },
+  "ph_photo_studio_london_hall": {
+   "room": {
+    "strength": 1.6320580275278482,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     59.639890046296294,
+     109.11228587962962,
+     70.32043981481482,
+     89.4121412037037
+    ],
+    "mean": 82.1211892361111,
+    "source_file": "hdri/photo_studio_london_hall_2k.hdr",
+    "source_md5": "b0566e6d8a8dffa457a332df15bc4392"
+   },
+   "wall": {
+    "strength": 0.21185349982023016,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.62862847222222,
+     98.20066550925925,
+     94.25223958333333,
+     93.55362847222223
+    ],
+    "mean": 95.65879050925925,
+    "source_file": "hdri/photo_studio_london_hall_2k.hdr",
+    "source_md5": "b0566e6d8a8dffa457a332df15bc4392"
+   }
+  },
+  "ph_brown_photostudio_02": {
+   "room": {
+    "strength": 1.545889062091791,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     74.28435763888889,
+     89.8785300925926,
+     77.79791087962963,
+     83.41152199074074
+    ],
+    "mean": 81.34308015046295,
+    "source_file": "hdri/brown_photostudio_02_2k.hdr",
+    "source_md5": "15f9d0a5bde4a67e0b7d266f07bc166c"
+   },
+   "wall": {
+    "strength": 0.23464867877763515,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     97.76028935185185,
+     98.02913773148148,
+     92.31001736111111,
+     92.3960474537037
+    ],
+    "mean": 95.12387297453704,
+    "source_file": "hdri/brown_photostudio_02_2k.hdr",
+    "source_md5": "15f9d0a5bde4a67e0b7d266f07bc166c"
+   }
+  },
+  "ph_christmas_photo_studio_05": {
+   "room": {
+    "strength": 1.3527788596940749,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     69.71416087962963,
+     89.72866319444445,
+     89.31521412037037,
+     78.94791087962963
+    ],
+    "mean": 81.92648726851851,
+    "source_file": "hdri/christmas_photo_studio_05_2k.hdr",
+    "source_md5": "03e5ff27a60e7244fb667a9447bfa645"
+   },
+   "wall": {
+    "strength": 0.2217520699130367,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.13827546296297,
+     96.43542824074073,
+     95.11017361111111,
+     94.02116898148148
+    ],
+    "mean": 95.42626157407408,
+    "source_file": "hdri/christmas_photo_studio_05_2k.hdr",
+    "source_md5": "03e5ff27a60e7244fb667a9447bfa645"
+   }
+  },
+  "ph_christmas_photo_studio_07": {
+   "room": {
+    "strength": 2.1803395967463723,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     102.92233217592593,
+     84.01918402777778,
+     54.014068287037034,
+     83.62672453703703
+    ],
+    "mean": 81.14557725694445,
+    "source_file": "hdri/christmas_photo_studio_07_2k.hdr",
+    "source_md5": "e16d9ff7ca2be58d0df0625dd509275f"
+   },
+   "wall": {
+    "strength": 0.21824593473839002,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.93395833333334,
+     97.58739583333333,
+     94.19247685185185,
+     92.96396412037036
+    ],
+    "mean": 95.41944878472222,
+    "source_file": "hdri/christmas_photo_studio_07_2k.hdr",
+    "source_md5": "e16d9ff7ca2be58d0df0625dd509275f"
+   }
+  },
+  "ph_photo_studio_loft_hall": {
+   "room": {
+    "strength": 2.771388097515245,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     79.36664930555555,
+     86.32172453703704,
+     73.82089699074074,
+     84.97614583333333
+    ],
+    "mean": 81.12135416666666,
+    "source_file": "hdri/photo_studio_loft_hall_2k.hdr",
+    "source_md5": "9fa7b441aa36d41c0487ab3ee0010034"
+   },
+   "wall": {
+    "strength": 0.23293463061390277,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     96.12820601851851,
+     100.10542245370371,
+     92.79653356481481,
+     91.15089699074075
+    ],
+    "mean": 95.04526475694445,
+    "source_file": "hdri/photo_studio_loft_hall_2k.hdr",
+    "source_md5": "9fa7b441aa36d41c0487ab3ee0010034"
+   }
+  },
+  "ph_marry_hall": {
+   "room": {
+    "strength": 1.0,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     67.22839699074073,
+     72.89649884259259,
+     91.29358217592592,
+     91.15202546296297
+    ],
+    "mean": 80.64262586805555,
+    "source_file": "hdri/marry_hall_2k.hdr",
+    "source_md5": "8151e5a0418e3026d54b2bb860a0621b"
+   },
+   "wall": {
+    "strength": 0.21172271809390944,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.62759837962963,
+     96.35201388888889,
+     94.99614583333333,
+     96.15849537037037
+    ],
+    "mean": 95.78356336805555,
+    "source_file": "hdri/marry_hall_2k.hdr",
+    "source_md5": "8151e5a0418e3026d54b2bb860a0621b"
+   }
+  },
+  "ph_brown_photostudio_05": {
+   "room": {
+    "strength": 1.5985551496390573,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     77.44189236111112,
+     65.82160300925926,
+     81.73434606481482,
+     102.43159143518518
+    ],
+    "mean": 81.85735821759259,
+    "source_file": "hdri/brown_photostudio_05_2k.hdr",
+    "source_md5": "33dc89c2454f528452fbf7749bacaf6a"
+   },
+   "wall": {
+    "strength": 0.21882230450027607,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.78057870370371,
+     97.6088425925926,
+     94.83395833333333,
+     93.63426504629629
+    ],
+    "mean": 95.46441116898148,
+    "source_file": "hdri/brown_photostudio_05_2k.hdr",
+    "source_md5": "33dc89c2454f528452fbf7749bacaf6a"
+   }
+  },
+  "ph_brown_photostudio_03": {
+   "room": {
+    "strength": 1.6639952471942079,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     67.68892939814815,
+     78.60134259259259,
+     85.06842592592592,
+     104.28850694444445
+    ],
+    "mean": 83.91180121527778,
+    "source_file": "hdri/brown_photostudio_03_2k.hdr",
+    "source_md5": "37c6ea7c0079334e3fadb2b0cc278868"
+   },
+   "wall": {
+    "strength": 0.21993589989878093,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.09228009259259,
+     98.8214525462963,
+     93.99623842592592,
+     93.95586226851852
+    ],
+    "mean": 95.46645833333334,
+    "source_file": "hdri/brown_photostudio_03_2k.hdr",
+    "source_md5": "37c6ea7c0079334e3fadb2b0cc278868"
+   }
+  },
+  "ph_brown_photostudio_04": {
+   "room": {
+    "strength": 1.5152444678666572,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     59.29900462962963,
+     70.8258275462963,
+     104.751875,
+     98.96397569444444
+    ],
+    "mean": 83.46017071759259,
+    "source_file": "hdri/brown_photostudio_04_2k.hdr",
+    "source_md5": "60ad26cef2b6eab1e3d4f96d34de6fbd"
+   },
+   "wall": {
+    "strength": 0.21473073249782285,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     95.94276041666667,
+     96.20342013888889,
+     94.29468171296297,
+     97.03136574074074
+    ],
+    "mean": 95.86805700231481,
+    "source_file": "hdri/brown_photostudio_04_2k.hdr",
+    "source_md5": "60ad26cef2b6eab1e3d4f96d34de6fbd"
+   }
+  },
+  "ph_christmas_photo_studio_03": {
+   "room": {
+    "strength": 3.6049052259890106,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     65.56533564814815,
+     85.50127893518518,
+     90.43597222222222,
+     81.64200231481482
+    ],
+    "mean": 80.78614728009259,
+    "source_file": "hdri/christmas_photo_studio_03_2k.hdr",
+    "source_md5": "96751a7ffe565b56ac17b928b179b220"
+   },
+   "wall": {
+    "strength": 0.31729596134804905,
+    "angles_deg": [
+     0,
+     90,
+     180,
+     270
+    ],
+    "means": [
+     94.45268518518519,
+     94.60477430555555,
+     92.59658564814815,
+     92.96123842592593
+    ],
+    "mean": 93.65382089120371,
+    "source_file": "hdri/christmas_photo_studio_03_2k.hdr",
+    "source_md5": "96751a7ffe565b56ac17b928b179b220"
+   }
+  }
+ }
+}

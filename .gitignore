@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# data, caches, checkpoints and outputs produced by the scripts
+/data/
+/cache/
+/checkpoints/
+/weights/
+/outputs/
+*.pt
+*.safetensors
+*.mp4

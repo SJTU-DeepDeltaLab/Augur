@@ -1,0 +1,63 @@
+{
+ "kind": "example",
+ "items": [
+  {
+   "sid": "L101_marble_topple_run_5k_d00",
+   "orig_sid": "L101_marble_topple_run_d00",
+   "mid": "L101_marble_topple_run",
+   "cfg": {
+    "pitch": 0.09045951504078957,
+    "e_pair": 0.30731442193454495,
+    "block_thick": 0.030026452644214705,
+    "slope_deg": 5.8666010046874995
+   },
+   "table_mu_r": 0.024,
+   "level": "Boundary",
+   "expect": "topple_1",
+   "batch": "5k",
+   "w": 1.0
+  },
+  {
+   "sid": "L101_marble_topple_run_5k_d01",
+   "orig_sid": "L101_marble_topple_run_d01",
+   "mid": "L101_marble_topple_run",
+   "cfg": {
+    "pitch": 0.10360250554062336,
+    "e_pair": 0.3071044172924554,
+    "block_thick": 0.02979565310459484,
+    "slope_deg": 5.9368511046875
+   },
+   "table_mu_r": 0.01,
+   "level": "Boundary",
+   "expect": "topple_2",
+   "batch": "5k",
+   "w": 1.0
+  },
+  {
+   "sid": "V001_5k_d00",
+   "orig_sid": "V001_d00",
+   "mid": "V001",
+   "cfg": {
+    "v0": 0.32124300000000006
+   },
+   "table_mu_r": 0.01,
+   "level": "Easy",
+   "expect": "moved",
+   "batch": "5k",
+   "w": 1.0
+  },
+  {
+   "sid": "V001_5k_d01",
+   "orig_sid": "V001_d01",
+   "mid": "V001",
+   "cfg": {
+    "v0": 0.32124300000000006
+   },
+   "table_mu_r": 0.024,
+   "level": "Easy",
+   "expect": "moved",
+   "batch": "5k",
+   "w": 1.0
+  }
+ ]
+}
