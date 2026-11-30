@@ -16,6 +16,18 @@ ChainReaction-52K contains **51,812 videos** from **13,709 simulated scenes** ac
 
 *Selected ChainReaction-52K renders from the paper's supplementary material.*
 
+### Eight more scenes from the benchmark
+
+![Eight ChainReaction-52K first frames: mixed chain, two waiting balls, balls in a basin, pendulum in a basin, two flaps, hairpin and flap, ball at a step, and a gap between pillars.](assets/chainreaction-benchmark-scenes.jpg)
+
+These are first frames from eight held-out ChainReaction-52K scenes shown from non-canonical camera viewpoints.
+
+### Appearance and outcome variation
+
+![Three simulated outcomes for a gate mechanism and four renders on wood, knit, tile and asphalt surfaces.](assets/chainreaction-variations.jpg)
+
+In the top row, the lines are projected simulation trajectories. Changes in release height and plate thickness determine whether the ball is blocked, passes and stops, or reaches the target. The bottom row shows the gate mechanism rendered with different camera, surface, wall and lighting settings.
+
 ## Augur generation examples
 
 Each row starts with the input image, then shows two selected frames from the generated video and the final frame from the simulation for comparison.
