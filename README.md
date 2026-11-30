@@ -8,6 +8,28 @@ video along this plan.
 **ChainReaction-52K** is a dataset of simulated rigid-body chain reactions seen from many viewpoints, with
 per-object 3D ground truth. `chainreaction/` is the code that generates it.
 
+## ChainReaction-52K scenes
+
+ChainReaction-52K contains **51,812 videos** from **13,709 simulated scenes** across **420 parametric mechanisms**. Each scene pairs rendered views with per-object 3D ground truth.
+
+![Six dataset renders: a hairpin and gate, two ridges, a pendulum, a basin, a head-on collision, and dominoes.](assets/chainreaction-scenes.jpg)
+
+*Selected ChainReaction-52K renders from the paper's supplementary material.*
+
+## Augur generation examples
+
+Each row starts with the input image, then shows two selected frames from the generated video and the final frame from the simulation for comparison.
+
+### Cosmos3-Edge on ChainReaction-52K
+
+![Three Cosmos3-Edge results on ChainReaction-52K: a mixed chain, a pendulum in a basin, and a ball toppling a block.](assets/augur-cosmos3-edge.jpg)
+
+### Wan2.2-TI2V-5B on RigidBench
+
+![Two Wan2.2 results on RigidBench: bouncy balls and a tomato with a coconut rolling down opposing ramps.](assets/augur-wan22.jpg)
+
+## Repository layout
+
 | directory | content | documentation |
 |---|---|---|
 | `augur/` | the method: training caches, the two-pass LoRA model on Wan2.2-TI2V-5B and Cosmos3-Edge, training, video generation, weight export | [`docs/AUGUR.md`](docs/AUGUR.md) |
@@ -21,7 +43,7 @@ Genesis and Blender) and can be installed separately.
 ## Installation
 
 ```bash
-git clone <this repository> && cd Augur
+git clone https://github.com/SJTU-DeepDeltaLab/Augur.git && cd Augur
 # method
 pip install -r requirements/augur.txt
 # dataset generation
@@ -43,9 +65,8 @@ scripts/augur/sample.sh cosmos3-edge <weights> <sid list>     # or sample_pack.s
 
 ## Data and weights
 
-This is a code-only release. The ChainReaction-52K videos and annotations and the trained Augur weights will be
-released separately; `docs/DATASET.md` describes the data layout the code reads and writes, and `docs/AUGUR.md`
-the weight format.
+- [ChainReaction-52K on Hugging Face](https://huggingface.co/datasets/deepdeltalab/ChainReaction-52K) contains the videos, annotations, and benchmark files. See [the data documentation](docs/DATASET.md) for the layout.
+- [Augur on Hugging Face](https://huggingface.co/deepdeltalab/Augur) contains the learned tensors for both backbones. See [the model documentation](docs/AUGUR.md) for the weight format.
 
 ## Citation
 
